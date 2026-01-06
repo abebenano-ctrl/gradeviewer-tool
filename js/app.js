@@ -1,7 +1,7 @@
 // ==========================================
 // ⚠️ CONFIGURE YOUR BACKEND URL HERE
 // ==========================================
-const SCRIPT_URL = "PASTE_YOUR_WEB_APP_URL_HERE";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbw6PuK-xWtoAiBRaXhppNq1GJc-sXVr23Anv34MeuY85d7ijkxhCn4hNbiJWAXBnA33gQ/exec";
 
 let chartInstance = null;
 
